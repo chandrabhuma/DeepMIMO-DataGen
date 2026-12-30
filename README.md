@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/deepmimo_banner.png"
+  <img src="https://github.com/chandrabhuma/DeepMIMO-DataGen/blob/main/deepmomo_banner.png"
        alt="DeepMIMO-DataGen Banner"
        width="100%">
 </p>
-# DeepMIMO-DataGen
+
 
 <p align="center">
   <strong>A lightweight Python toolkit for generating wireless channel datasets using DeepMIMO v4.</strong>
@@ -17,9 +17,28 @@
   <img src="https://img.shields.io/badge/Tests-48%20passed-success.svg" alt="48 tests passed">
 </p>
 
-DeepMIMO-DataGen simplifies the generation, organization, and storage of Channel State Information (CSI) and complex path-domain Channel Impulse Response (CIR) coefficients from DeepMIMO ray-tracing scenarios.
+---
+<p align="center">
+  <img src="https://github.com/chandrabhuma/UQBench/blob/main/bec_logo.jpg"
+       alt="College Logo"
+       width="130">
+</p>
+<p align="center">
+  <strong>Developed by</strong><br>
+  <strong>Dr. B. Chandra Mohan</strong><br>
+  Professor, Department of Electronics and Communication Engineering<br>
+  Bapatla Engineering College, Bapatla-522102
+</p>
 
-It provides a simple Python interface for researchers and students to discover DeepMIMO scenarios, select a scene, generate channel datasets, and save the results without repeatedly implementing DeepMIMO loading and configuration routines.
+
+📡 DeepMIMO-DataGen simplifies the generation, organization, and storage of Channel State Information (CSI) and complex path-domain Channel Impulse Response (CIR) coefficients from DeepMIMO ray-tracing scenarios.
+
+🛠️ It provides a simple Python interface for researchers and students to:
+- 🔎 Discover available DeepMIMO scenarios.
+- 🗺️ Select a desired wireless propagation scene.
+- ⚙️ Generate channel datasets with configurable parameters.
+- 💾 Save and organize channel data for further research.
+🚀 The toolkit eliminates the need to repeatedly implement DeepMIMO loading and configuration routines, making wireless channel dataset generation more convenient and accessible.
 
 ---
 
@@ -508,15 +527,32 @@ These functionalities may be considered in future versions.
 - [ ] Advanced time-varying channel generation.
 
 ---
+## 📡 About DeepMIMO-DataGen
 
-## 🙏 Acknowledgements
+**DeepMIMO-DataGen** simplifies the generation, organization, and storage of **Channel State Information (CSI)** and complex path-domain **Channel Impulse Response (CIR)** coefficients from DeepMIMO ray-tracing scenarios.
 
-DeepMIMO-DataGen builds upon the DeepMIMO framework for ray-tracing-based wireless channel generation.
+🛠️ It provides a simple Python interface for researchers and students to:
 
-**DeepMIMO project:**  
-https://github.com/DeepMIMO/DeepMIMO
+- 🔎 Discover available DeepMIMO scenarios.
+- 🗺️ Select a desired wireless propagation scene.
+- ⚙️ Generate channel datasets using configurable parameters.
+- 💾 Save and organize generated channel data for further research.
 
-Please cite the original DeepMIMO publications when using the underlying DeepMIMO dataset and framework in academic research.
+🚀 By automating DeepMIMO loading and configuration routines, DeepMIMO-DataGen makes wireless channel dataset generation easier, faster, and more accessible.
+
+## 📚 Citation
+
+If you use **DeepMIMO-DataGen** in your research, please cite it as follows:
+
+```bibtex
+@software{bhuma_deepmimo_datagen,
+  author = {Bhuma, Chandra Mohan},
+  title = {DeepMIMO-DataGen: A Python Toolkit for Generating Wireless Channel Datasets},
+  year = {2026},
+  version = {0.1.0},
+  url = {https://github.com/chandrabhuma/DeepMIMO-DataGen}
+}
+```
 
 ---
 
@@ -526,7 +562,15 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 ---
 
-<p align="center">
-  <strong>DeepMIMO-DataGen | Version 0.1.0</strong><br>
-  <em>A simple interface for discovering scenes and generating wireless channel datasets.</em>
-</p>
+
+---
+## 🙏 Acknowledgements
+---
+The author would like to thank the faculty of ECE Department, Dr.Nazeer Shaik, Principal, Bapatla Engineering College and the Management of Bapatla Engineering College for their support and encouragement. 
+
+DeepMIMO-DataGen builds upon the DeepMIMO framework for ray-tracing-based wireless channel generation.
+
+**DeepMIMO project:**  
+https://github.com/DeepMIMO/DeepMIMO
+
+Please cite the original DeepMIMO publications when using the underlying DeepMIMO dataset and framework in academic research.
