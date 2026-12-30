@@ -40,7 +40,7 @@ It provides a simple Python interface for researchers and students to discover D
 ### Install from GitHub
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DeepMIMO-DataGen.git
+git clone https://github.com/chandrabhuma/DeepMIMO-DataGen.git
 cd DeepMIMO-DataGen
 pip install .
 ```
