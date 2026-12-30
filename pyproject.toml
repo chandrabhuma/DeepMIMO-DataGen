@@ -1,0 +1,62 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "deepmimo-datagen"
+version = "0.1.0"
+description = "A simple Python toolkit for generating CSI and CIR datasets using DeepMIMO v4"
+readme = "README.md"
+authors = [
+    {name = "DeepMIMO-DataGen Contributors"}
+]
+license = "MIT"
+requires-python = ">=3.11"
+
+dependencies = [
+    "deepmimo>=4.0.5",
+    "numpy>=1.24"
+]
+
+keywords = [
+    "DeepMIMO",
+    "MIMO",
+    "wireless communications",
+    "CSI",
+    "CIR",
+    "channel generation",
+    "6G",
+    "dataset generation"
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Operating System :: OS Independent"
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "build>=1.2",
+    "twine>=5.0"
+]
+
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["deepmimo_datagen*"]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
