@@ -70,12 +70,12 @@
 - DeepMIMO v4
 - NumPy
 
-### Install from GitHub
+### Install from GitHub in Colab
 
 ```bash
-git clone https://github.com/chandrabhuma/DeepMIMO-DataGen.git
-cd DeepMIMO-DataGen
-pip install .
+!git clone https://github.com/chandrabhuma/DeepMIMO-DataGen.git
+%cd DeepMIMO-DataGen
+!pip install .
 ```
 
 For development and testing:
