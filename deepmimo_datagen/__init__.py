@@ -7,7 +7,7 @@ from .generator import (
 )
 from .storage import save_result
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "ChannelConfig",
