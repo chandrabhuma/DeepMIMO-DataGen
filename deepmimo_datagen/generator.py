@@ -57,29 +57,31 @@ class DeepMIMOGenerator:
         self.load_params = load_params or {}
 
     def _ensure_scene_downloaded(self):
-        """Automatically download the scene if it is not available locally."""
+    """Automatically download the scene if it is not available locally."""
 
-        scene_root = (
-            Path(dm.__file__).resolve().parent.parent
-            / "deepmimo_scenarios"
+        scene_path = Path(
+            dm.get_scenario_folder(self.scene_name)
         )
-
-        scene_path = scene_root / self.scene_name
-
+    
         if scene_path.exists():
             print("Scene already available locally.")
             return
-
+    
         print(f"Scene not found locally. Downloading: {self.scene_name}")
-
+    
         dm.download(self.scene_name)
-
+    
+        # Resolve the path again after downloading
+        scene_path = Path(
+            dm.get_scenario_folder(self.scene_name)
+        )
+    
         if not scene_path.exists():
             raise FileNotFoundError(
                 f"Scene download failed or expected directory was not found: "
                 f"{scene_path}"
             )
-
+    
         print("Scene downloaded successfully.")
 
     def _get_datasets(self, scene_data):
